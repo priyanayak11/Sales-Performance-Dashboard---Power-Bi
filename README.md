@@ -20,7 +20,6 @@ This project presents an interactive Sales Performance Dashboard built using Mic
 📂 Dataset
 
 The dashboard uses structured sales data containing information such as:
-
 - Sales revenue
 - Products / categories
 - Regions / locations
@@ -29,18 +28,16 @@ The dashboard uses structured sales data containing information such as:
 
 📈 Key Features
 
-✅ KPI Cards (Total Sales, Revenue, etc.)
-📊 Trend Analysis over time
-🌍 Regional performance comparison
-🏆 Top products and categories
-🔍 Interactive filters and slicers
-📉 Visual insights for decision support
-Effective dashboards typically include KPIs, trends, segmentation, and interactive visuals to uncover patterns and improve business planning.
+- ✅ KPI Cards (Total Sales, Revenue, etc.)
+- 📊 Trend Analysis over time
+- 🌍 Regional performance comparison
+- 🏆 Top products and categories
+- 🔍 Interactive filters and slicers
+- 📉 Visual insights for decision support
 
 💡 Insights Delivered
 
 This dashboard enables stakeholders to:
-
 - Monitor sales growth and patterns
 - Identify high-revenue segments
 - Detect underperforming areas
